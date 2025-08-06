@@ -5,9 +5,9 @@
 ```javascript
 
 const eoan = {
-    about: "👨🏻‍💻 Computer Science Masters student & Owner @ WebSpace",
+    about: "👨🏻‍💻 PhD student in Software Sustainability & Managing Director @ WebSpace",
     workingOn: [
-        "PhD in Green IT at Università degli Studi dell'Aquila, Italy",
+        "PhD between Università degli Studi dell'Aquila, IT & University of Groningen, NL",
         "Running WebSpace",
         "Consulting & Training Software Engineers"
     ],
