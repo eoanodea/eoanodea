@@ -1,34 +1,16 @@
-<div>
-<h1 style="text-align: left;font-size:50px;font-weight:800">Hi there, I'm Eoan 👋</h1>
-</div>
-    
-```javascript
+# Eoan O'Dea
 
-const eoan = {
-    about: "👨🏻‍💻 PhD student in Software Sustainability & Managing Director @ WebSpace",
-    workingOn: [
-        "PhD between Università degli Studi dell'Aquila, IT & University of Groningen, NL",
-        "Running WebSpace",
-        "Consulting & Training Software Engineers"
-    ],
-    technologies: {
-        frontend: {
-            frameworks: [React, Vue, Next.js, Flutter, ReactNative, SwiftUI],
-        },
-        backend: [NodeJS, Express, GraphQL, PHP, C++, Java, Spring],
-        devOps: [Docker, ZSH, Bash, Git, Python, Apache, cPanel, AWS],
-        databases: [MongoDB, MySQL, PostgreSQL],
-    },
-};
+PhD researcher in software sustainability, on a joint PhD between Università dell'Aquila and the University of Groningen. I measure the energy cost of microservices and how architecture decisions change it.
 
-````
+My research covers four lines:
 
-</h3>
+- **Measuring energy:** finding where microservice systems actually spend energy, service by service.
+- **Architecture decisions:** what monolith vs microservices, granularity and tactics mean for the energy bill.
+- **Green operations:** carbon- and performance-aware autoscaling for systems in production.
+- **Energy smells:** spotting and refactoring the antipatterns that quietly waste energy.
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eoanodea&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
+Papers, plain-language explainers and talks are on [eoan.ie](https://eoan.ie/?ref=github). Replication packages for my papers are in the pinned repos below.
 
+I also direct [WebSpace](https://web-space.ie/?ref=github), a lean technical team building high-performance WordPress systems and scalable MVPs.
 
-[![Linkedin: eoanodea](https://img.shields.io/badge/-eoanodea-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/eoanodea/)](https://www.linkedin.com/in/eoanodea/)
-[![Personal Website](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://about.eoan.ie/)](https://about.eoan.ie)
-[![WebSpace](https://img.shields.io/badge/Website-46a2f1.svg?&style=flat-square&logo=Google-Chrome&logoColor=white&link=https://web-space.design/)](https://web-space.ie/)
-![](https://visitor-badge.glitch.me/badge?page_id=eoanodea.eoanodea)
+[Google Scholar](https://scholar.google.com/citations?user=MSJdQmQAAAAJ) · [ORCID](https://orcid.org/0009-0009-0469-1092) · [LinkedIn](https://www.linkedin.com/in/eoanodea/)
